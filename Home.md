@@ -33,7 +33,7 @@ O projeto é contido em um único arquivo (`sistema_notas.py`) e utiliza uma abo
     $$\text{Média} = \frac{\sum \text{Notas}}{\text{Quantidade de Notas}}$$
     A média é calculada usando `sum(notas) / len(notas)` e arredondada para duas casas decimais.
 6.  **Avaliação da Situação:**
-    * Se a média for **maior ou igual a 7.0**, a situação é definida como "APROVADO(A) ✅".
+    * Se a média for **maior ou igual a 6.0**, a situação é definida como "APROVADO(A) ✅".
     * Caso contrário, a situação é definida como "REPROVADO(A) ❌".
 7.  **Relatório Final:** As informações completas do dicionário `aluno` são impressas de forma clara e formatada no console.
 
@@ -63,7 +63,7 @@ Não há etapas de instalação complexas ou dependências de terceiros.
 
 | Regra de Negócio | Implementação no Código |
 | :--- | :--- |
-| **Média de Aprovação** | Média $\ge 7.0$ (variável `media_aprovacao = 7.0`). |
+| **Média de Aprovação** | Média $\ge 6.0$ (variável `media_aprovacao = 6.0`). |
 | **Intervalo de Notas Válido** | $0 \le \text{Nota} \le 10$. O *loop* solicita a nota novamente se estiver fora deste intervalo. |
 | **Tratamento de Dados** | Conversão para `float` e validação com `try...except` para entrada não-numérica. |
 | **Formato do Nome** | O nome do aluno é formatado usando `.strip().title()` para remover espaços e capitalizar as iniciais. |
